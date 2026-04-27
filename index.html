@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teddy Gift Card - Pics & Video</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Video -->
+  <video autoplay muted loop id="bgVideo">
+    <source src="video .frind.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+
+  <div class="app">
+    <!-- Page 1: Naam Input -->
+    <div class="page active" id="page1">
+      <h1>🎁 MY BEST FRIND</h1>
+      <p class="subtitle">YOU  ARE SPECIAL FOR ME </p>
+      
+      <!-- Gallery Pics -->
+      <div class="gallery">
+        <img src="roz 5.jpeg" alt="Gift 1">
+        <img src="roz1.jpeg" alt="Gift 2">
+        <img src="roz2.jpeg" alt="Gift 3">
+      </div>
+
+      <div class="input-wrapper">
+        <input type="text" id="userName" placeholder="Apna naam yahan likho..." autocomplete="off">
+      </div>
+      <button class="btn" id="nextBtn">Next Step →</button>
+    </div>
+
+    <!-- Page 2: Gift Reveal -->
+    <div class="page" id="page2">
+      <h1 id="welcomeHeading">CUTEST AND LOVELY!</h1>
+      <p class="subtitle">KUCH YADE HA  JIN MA TUM AK YAD HO</p>
+      
+      <!-- Video Player -->
+      <div class="video-box">
+        <video controls poster="./video-thumb.jpg" id="giftVideo">
+          <source src="vider peortry.mp4" type="video/mp4">
+          Browser video support nahi karta
+        </video>
+      </div>
+
+      <div class="gift-card">
+        <div class="gift-icon">🎉</div>
+        <div class="gift-code">AGYA BHIYA TERA LYA AK GIFT HA</div>
+        <p class="gift-text">HA YA TER LYA HA</p>
+        <p class="gift-for" id="giftForName"></p>
+      </div>
+      <button class="btn" id="claimBtn">🎁 Claim Gift</button>
+      <button class="btn btn-secondary" id="resetBtn">↻ Dobara</button>
+    </div>
+  </div>
+
+  <!-- Teddy Bear Guide -->
+  <div class="teddy-container bouncing" id="teddy">
+    <div class="speech-bubble" id="teddyBubble">Yahan apna naam likho na! 👆</div>
+    <img src="teddy.jpeg" alt="Teddy Guide">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
